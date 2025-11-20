@@ -1,0 +1,8 @@
+C:\donout\4Layers\obj\Debug\net8.0\4Layers.csproj.AssemblyReference.cache
+C:\donout\4Layers\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\donout\4Layers\obj\Debug\net8.0\4Layers.GeneratedMSBuildEditorConfig.editorconfig
+C:\donout\4Layers\obj\Debug\net8.0\4Layers.AssemblyInfoInputs.cache
+C:\donout\4Layers\obj\Debug\net8.0\4Layers.AssemblyInfo.cs
+C:\donout\4Layers\obj\Debug\net8.0\4Layers.csproj.CoreCompileInputs.cache
+C:\donout\4Layers\obj\Debug\net8.0\4Layers.MvcApplicationPartsAssemblyInfo.cs
+C:\donout\4Layers\obj\Debug\net8.0\4Layers.MvcApplicationPartsAssemblyInfo.cache
