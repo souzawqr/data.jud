@@ -1,9 +1,9 @@
 {
   "ExpandedNodes": [
     "",
-    "\\Controllers",
-    "\\Properties"
+    "\\domain",
+    "\\infra",
+    "\\models"
   ],
-  "SelectedNode": "\\4Layers.slnx",
   "PreviewInSolutionExplorer": false
 }

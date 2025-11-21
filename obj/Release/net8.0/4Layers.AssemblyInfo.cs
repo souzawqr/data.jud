@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("4Layers")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ee8a07ba6d4191824d11b1cf4526a067b4826e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("4Layers")]
 [assembly: System.Reflection.AssemblyTitleAttribute("4Layers")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
